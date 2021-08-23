@@ -44,6 +44,8 @@ responsibilities, tasks, administration. [Issue #11](https://github.com/PyAr/Ope
 > For the online test version, it has been enabled in the project in [openlex.pythonanywhere](https://openlex.pythonanywhere.com/Openlex_prueba/default/index), for this, changes were made in the creation of the test databases, a test user was created facilitating its access in the description of the main page and they were loaded data predefined to the same.
 > > Suggestion for future improvements
 > > * Add a captcha at the beginning for your login so that in this way avoid bot attacks to the website
+
+![](https://user-images.githubusercontent.com/73370773/130387671-e037078d-39f9-4026-b85f-8d96ffa1d968.gif)
 * Import and export massive data to make it compatible with other systems such as
 lexdoctor.
 > Studying the system to make it compatible, it has been found that the private app is a closed system which does not have an open source API to make it compatible with other systems, for this reason we have focused on making sure that the application itself can export and import the tables in the different formats, to achieve this has been worked on:
